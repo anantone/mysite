@@ -11,6 +11,7 @@ task default: :deploy
 desc "Build the Bridgetown site for deployment"
 task :deploy => [:clean, "frontend:build"] do
   Bridgetown::Commands::Build.start
+  sh "scp -r output root@100.65.0.8:/usr/share/caddy/mysite"
 end
 
 desc "Build the site in a test environment"

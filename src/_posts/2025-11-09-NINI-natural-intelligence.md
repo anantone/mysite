@@ -14,6 +14,7 @@ Although NINI began as a CLI program (in Python, with few dependencies to connec
 
 - [source code](https://github.com/anantone/NINI)
 - [webapp]( https://anbarto.pythonanywhere.com)
+- [NEW WEBAPP in Ruby](https://nini.anantone.me)
 
 In the program, I use cookies so that only after trying _at least one_ of the features does one get access to a [more or less white](https://github.com/anantone/NINI/blob/main/Technically_white_paper.txt) paper explaining what my intentions were (but because you're special, [you can read it here](https://github.com/anantone/NINI/blob/main/Technical_white_paper.md)).
 
