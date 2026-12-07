@@ -306,6 +306,8 @@ pre {
   font-size: 1.15em;
   color: var(--muted);
   margin-bottom: 0.5rem;
+  hyphens: manual;
+  text-wrap: pretty;
 }
 
 .intro + .elsewhere {
