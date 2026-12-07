@@ -1,13 +1,14 @@
 ---
 layout: post
 title:  "Learning Bridgetown, Part 2"
+description: "A guided tour of the Bridgetown scaffold: what each file and folder does, and which ones a beginner needs."
 date:   2025-12-30 14:16:03 +0100
 categories: projects ruby-tools
 ---
 
 You can start a web application with one file (like `config.ru` for [Roda](https://anantone.me/ruby-tools/2025/12/25/intro-to-roda/)) and build from there. If instead you use a framework like Bridgetown (or Sinatra, Rails, Cuba, etc.), you will be provided with a "scaffold" of initial files and folders, setting up a standard organization for your project. This is very useful, but can also confuse beginning developers, as it mixes the various building blocks of the framework in a manner that is conventional and convenient _if you know what each part is for_. 
 
-![view of the Bridgetown scaffold](/images/bridgetown-scaffold.png)
+![view of the Bridgetown scaffold](/images/bridgetown-scaffold.webp)
 
 Some of this information comes from general programming knowledge (about Ruby, JavaScript, etc.), something that everyone possesses in different amounts at different times. Other Bridgetown specific information can be found in the official documentation. Yet when I first started with Bridgetown, I wished I could have found a quick summary of the building blocks and scaffold that I was beginning to work with.
 
@@ -58,7 +59,6 @@ When you create a new project with the `bridgetown new` command, this initial sc
 
 **Files:**
 
-- **bridgetown.config.yml** — The main Bridgetown configuration file for site-wide settings like URL, permalink style, timezone, and collections.
 - **.gitignore** — A list of files to be ignored by git.
 - **.ruby-version** — The version of Ruby used for this project.
 - **config.ru** — Configuration for a Rack-based (in this case, Roda) web server interface. Puma uses this to boot up the web server.
@@ -74,17 +74,15 @@ When you create a new project with the `bridgetown new` command, this initial sc
 
 # The `src` folder
 
-![src folder in scaffold](/images/scaffold-src.png)
-
 As noted above, a beginning developer just starting a new site or blog with Bridgetown needs only concern oneself with the `src` folder, where the content lives. Yet opening this folder can also be disconcerting, initially. Here is a quick description (**Hint:** initially, you will want to modify the `site_metadata.yml` file in the `data` folder, and add your blog posts in the `posts` folder. For other types of content, you will need to look in more details at "collections".):
 
 **Folders:**
 
-- **components** — Reusable view components that can include Ruby classes, templates (ERB, Liquid, Serbea), and sidecar CSS/JS files. Components encapsulate markup, styling, and behavior. Accessed via `render ComponentName.new`.
-- **data** — Data files (YAML, JSON, CSV, TSV, or Ruby `.rb` files) that provide centralized, reusable data accessible across your site via `site.data`. Includes `site_metadata.yml` for site-wide settings.
-- **layouts** — Page layout templates that wrap your content. Typically includes a `default` layout and specialized layouts (like `post`) that can inherit from others. Accessed via the `layout` front matter key.
-- **partials** — Reusable template fragments (like headers, footers, navigation) that can be included in layouts and other templates via `render "partial_name"`. Similar to Rails partials.
-- **posts** — Blog posts, typically Markdown files with a date-prefixed filename format (`YYYY-MM-DD-title.md`). Part of the built-in `posts` collection.
+- **_components** — Reusable view components that can include Ruby classes, templates (ERB, Liquid, Serbea), and sidecar CSS/JS files. Components encapsulate markup, styling, and behavior. Accessed via `render ComponentName.new`.
+- **_data** — Data files (YAML, JSON, CSV, TSV, or Ruby `.rb` files) that provide centralized, reusable data accessible across your site via `site.data`. Includes `site_metadata.yml` for site-wide settings.
+- **_layouts** — Page layout templates that wrap your content. Typically includes a `default` layout and specialized layouts (like `post`) that can inherit from others. Accessed via the `layout` front matter key.
+- **_partials** — Reusable template fragments (like headers, footers, navigation) that can be included in layouts and other templates via `render "partial_name"`. Similar to Rails partials.
+- **_posts** — Blog posts, typically Markdown files with a date-prefixed filename format (`YYYY-MM-DD-title.md`). Part of the built-in `posts` collection.
 - **images** — Static image files (SVGs, PNGs, JPGs, etc.) that get copied to the output folder. Referenced via relative URLs like `/images/logo.svg`.
 
 **Files:**

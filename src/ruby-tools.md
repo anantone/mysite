@@ -1,14 +1,8 @@
 ---
-layout: post
+layout: page
 title: "Useful Ruby Tools"
 ---
 
-<ul>
-  <% collections.posts.each do |post| %>
-  <% if post.data.categories.include?('ruby-tools')%>
-    <li>
-      <a href="<%= post.relative_url %>"><%= post.data.title %></a>
-    </li>
-  <% end %>
-  <% end %>
-</ul>
+<p class="intro">Gems and frameworks I've tried, with notes from a newcomer.</p>
+
+<%= render Shared::PostList.new(posts: collections.posts.resources, category: "ruby-tools", show_tags: false) %>

@@ -1,12 +1,12 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<% resource_title = strip_html(strip_newlines(title)) %>
-<title><% if resource_title != "Index" %><%= resource_title %> | <%= metadata.title %><% else %><%= metadata.title %>: <%= metadata.tagline %><% end %></title>
-
-<meta name="description" content="<%= metadata.description %>" />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1b1917" media="(prefers-color-scheme: dark)" />
 
 <link rel="stylesheet" href="<%= asset_path :css %>" />
 <script src="<%= asset_path :js %>" defer></script>
 <%= live_reload_dev_js %>
+<%# The seo tag writes <title>, the meta description and the Open Graph tags %>
 <%= seo %>
 <%= feed_meta %>

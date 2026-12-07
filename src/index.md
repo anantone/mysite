@@ -2,24 +2,11 @@
 layout: default
 ---
 
-# Welcome to anantone[^1]'s Corner
+# Welcome to anantone's Corner
 
-[^1]: That's me on [Github](https://github.com/anantone) and [Codeberg](https://codeberg.org/anantone)
+<p class="intro">Thoughts about programming and writing, from a learner's perspective. Attempts, self-taught tutorials, pet projects, experiments.</p>
+<p class="elsewhere">I'm anantone on <a href="https://github.com/anantone">GitHub</a> and <a href="https://codeberg.org/anantone">Codeberg</a>, also known as <a href="https://antoine.bargel.org">Antoine Bargel</a>.</p>
 
-This is currently a test website, with the [potential](https://anantone.me/projects/ruby-tools/2025/11/13/learning-bridgetown/) to become a blog
-about programming and writing.
+## Posts
 
-## Previous posts
-
-<ul>
-  <% collections.posts.each do |post| %>
-    <li>
-      <a href="<%= post.relative_url %>"><%= post.data.title %> (#<%= post.data.categories[0] %>)</a>
-    </li>
-  <% end %>
-</ul>
-
-
-
-----
-
+<%= render Shared::PostList.new(posts: collections.posts.resources) %>

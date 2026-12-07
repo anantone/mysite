@@ -11,7 +11,11 @@ task default: :deploy
 desc "Build the Bridgetown site for deployment"
 task :deploy => [:clean, "frontend:build"] do
   Bridgetown::Commands::Build.start
-  sh "scp -r output root@100.65.0.8:/usr/share/caddy/mysite"
+  # Mirror output/ to the server: --delete removes pages that no longer exist.
+  # The trailing slashes matter: the *contents* of output/ land in the target folder,
+  # which must be the folder Caddy serves (its `root` directive).
+  target = ENV.fetch("DEPLOY_TARGET", "bridgetown@66.96.83.113:/usr/share/caddy/mysite/output/")
+  sh "rsync -az --delete output/ #{target}"
 end
 
 desc "Build the site in a test environment"

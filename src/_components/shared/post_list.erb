@@ -1,0 +1,16 @@
+<ol class="post-list" reversed>
+  <% @posts.each do |post| %>
+    <li class="post-list__item">
+      <time class="post-list__date" datetime="<%= post.date.strftime('%F') %>"><%= post.date.strftime("%-d %b %Y") %></time>
+      <div>
+        <a class="post-list__title" href="<%= post.relative_url %>"><%= post.data.title %></a>
+        <% if post.data.description %>
+          <p class="post-list__desc"><%= post.data.description %></p>
+        <% end %>
+        <% if @show_tags %>
+          <%= render Shared::Tags.new(categories: post.data.categories) %>
+        <% end %>
+      </div>
+    </li>
+  <% end %>
+</ol>

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "What requires documentation"
+description: "A short essay on what requires documentation: everything to someone, something to anyone."
 date:   2025-12-22 18:33:03 +0100
 categories: docs
 ---

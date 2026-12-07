@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Learning Bridgetown, Part 1"
+description: "The first note from building this site with Bridgetown, written when there was barely a site to read."
 date:   2025-11-13 15:18:03 +0100
 categories: projects ruby-tools
 ---

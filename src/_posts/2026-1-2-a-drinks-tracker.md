@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "A Drinks Tracker: Really?"
+description: "A plain-text Ruby CLI for tracking drinks, mood and weight, with plans for a Sequel and Roda web app and an API."
 date:   2026-1-2 09:12:03 +0100
 categories: projects
 ---

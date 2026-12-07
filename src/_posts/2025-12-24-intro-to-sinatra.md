@@ -1,6 +1,7 @@
 ---
 layout: post
-title:  "Intro to Sinatra (the Ruby web framework) Episode 1"
+title:  "Intro to Sinatra, Episode 1"
+description: "Coming from Python's Bottle, a first look at Sinatra, a minimal Ruby web framework, and how it defines routes."
 date:   2025-12-24 17:12:03 +0100
 categories: ruby-tools
 ---
@@ -25,7 +26,7 @@ require 'sinatra'```
 
 This simple example states that for a GET request sent to the root URL, the string 'something' will be sent to the browser and rendered.
 
-![something rendered](/images/something.png)
+![something rendered](/images/something.webp)
 
 Equally simply, I can provide an [erb template][erb] and define the route as 
 ```ruby
@@ -36,11 +37,11 @@ end
 which ends up rendering my `menu.erb` template:
 
 Template
-![template](/images/menu-template.png)
+![template](/images/menu-template.webp)
 
 Rendered page (including CSS file)
 
-![example frontpage](/images/nini-frontpage.png)
+![example frontpage](/images/nini-frontpage.webp)
 
 So far, so good, Sinatra has really provided as straightforward an experience as Bottle. We've just rendered a template, though. In the next episode, we'll try to have some kind of computation happen toward our request.  
 

@@ -3,12 +3,6 @@ layout: page
 title: "Pet Projects"
 ---
 
-<ul>
-  <% collections.posts.each do |post| %>
-  <% if post.data.categories.include?('projects')%>
-    <li>
-      <a href="<%= post.relative_url %>"><%= post.data.title %></a>
-    </li>
-  <% end %>
-  <% end %>
-</ul>
+<p class="intro">Programs I'm building to learn, and to use.</p>
+
+<%= render Shared::PostList.new(posts: collections.posts.resources, category: "projects", show_tags: false) %>

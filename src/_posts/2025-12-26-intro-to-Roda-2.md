@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  "Intro to Roda (Ruby web framework) Episode 2"
+title:  "Intro to Roda, Episode 2"
+description: "Rebuilding NINI's Wikipedia search feature in Roda with a simple GET form."
 date:   2025-12-26 00:46:03 +0100
 categories: ruby-tools
 ---
+
 
 My first feature is a simple Wikipedia search. (If you're wondering what the point is, please try [NINI][nini] or refer to [this post][nini-post].)
 
@@ -71,4 +73,3 @@ So far, setting up a GET route with Roda was quite similar to my experience with
 
 [NINI]: https://anbarto.pythonanywhere.com
 [nini-post]: /projects/2025/11/09/nini-natural-intelligence/
-

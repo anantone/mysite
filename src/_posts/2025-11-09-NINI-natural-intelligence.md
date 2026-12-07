@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "NINI: A Natural Intelligence Enabler"
+description: "NINI, a Code in Place final project that enables natural intelligence instead of the artificial kind: Wikipedia search, a haiku workshop and a suggestion box."
 date:   2025-11-09 17:31:03 +0100
 categories: projects
 ---
@@ -90,7 +91,7 @@ Would you like help with one of those next?"
 
 Having little to no ambition to take this project further, I just asked kind AI to suggest a cover image. Here it is:
 
-![Nini Cover](/images/nini-cover.png)
+![Nini Cover](/images/nini-cover.webp)
 
 (yes, it is a typo)
 

@@ -1,7 +1,34 @@
 ---
 layout: default
 ---
+<%
+  words = strip_html(resource.content.to_s).split.size
+  minutes = [(words / 220.0).round, 1].max
+  # Posts are sorted newest first, so the "next" resource is the older post
+  older = resource.next_resource
+  newer = resource.previous_resource
+%>
+<article>
+  <header class="post-header">
+    <h1><%= data.title %></h1>
+    <div class="post-meta">
+      <time datetime="<%= resource.date.strftime('%F') %>"><%= resource.date.strftime("%-d %B %Y") %></time>
+      <span aria-hidden="true">·</span>
+      <span><%= minutes %> min read</span>
+      <%= render Shared::Tags.new(categories: data.categories) %>
+    </div>
+  </header>
 
-<h1><%= data.title %></h1>
+  <%= yield %>
+</article>
 
-<%= yield %>
+<% if older || newer %>
+  <nav class="post-pager" aria-label="More posts">
+    <% if older %>
+      <a class="prev" href="<%= older.relative_url %>"><small>← Older</small><%= older.data.title %></a>
+    <% end %>
+    <% if newer %>
+      <a class="next" href="<%= newer.relative_url %>"><small>Newer →</small><%= newer.data.title %></a>
+    <% end %>
+  </nav>
+<% end %>

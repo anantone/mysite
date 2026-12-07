@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Intro to Roda, Episode 3"
+description: "Branching GET and POST routes in Roda for a haiku workshop, and saving poems to SQLite."
 date:   2025-12-26 21:12:03 +0100
 categories: ruby-tools
 ---

@@ -1,11 +1,12 @@
-<header>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-title" href="<%= relative_url '/' %>"><%= @metadata.title %></a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <% links.each do |label, path| %>
+          <li><a href="<%= relative_url path %>"<%= ' aria-current="page"'.html_safe if current?(path) %>><%= label %></a></li>
+        <% end %>
+      </ul>
+    </nav>
+  </div>
 </header>
-
-<nav>
-  <ul>
-    <li><a href="<%= relative_url '/' %>">Home</a></li>
-    <li><a href="<%= relative_url '/projects' %>">Pet Projects</a></li>
-    <li><a href="<%= relative_url '/ruby-tools' %>">Useful Ruby tools</a></li>
-    <li><a href="<%= relative_url '/documentation' %>">Documentation</a></li>
-  </ul>
-</nav>

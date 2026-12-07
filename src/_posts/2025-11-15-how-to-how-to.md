@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "How-to: Write a how-to"
+description: "A self-referential how-to guide on writing how-to guides."
 date:   2025-11-15 10:33:03 +0100
 categories: docs
 ---

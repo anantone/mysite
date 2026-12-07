@@ -1,4 +1,11 @@
-<footer>
-  This site made with ❤️ and <a href="https://bridgetownrb.com">Bridgetown</a>.<br>
-  Contact me at <a href="mailto:<%= metadata.email %>"><%= metadata.email %></a>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p>Made with ❤️ and <a href="https://bridgetownrb.com">Bridgetown</a>.</p>
+    <ul>
+      <li><a href="https://github.com/anantone">GitHub</a></li>
+      <li><a href="https://codeberg.org/anantone">Codeberg</a></li>
+      <li><a href="<%= relative_url '/feed.xml' %>">RSS</a></li>
+      <li><a href="mailto:<%= metadata.email %>">Email</a></li>
+    </ul>
+  </div>
 </footer>

@@ -1,0 +1,5 @@
+<ul class="tags" aria-label="Categories">
+  <% tags.each do |tag| %>
+    <li><% if tag[:path] %><a class="tag" href="<%= tag[:path] %>"><%= tag[:label] %></a><% else %><span class="tag"><%= tag[:label] %></span><% end %></li>
+  <% end %>
+</ul>

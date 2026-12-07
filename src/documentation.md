@@ -2,12 +2,7 @@
 layout: page
 title: "Documentation"
 ---
-<ul>
-  <% collections.posts.each do |post| %>
-  <% if post.data.categories.include?('docs')%>
-    <li>
-      <a href="<%= post.relative_url %>"><%= post.data.title %></a>
-    </li>
-  <% end %>
-  <% end %>
-</ul>
+
+<p class="intro">Writing about documentation, and practising it.</p>
+
+<%= render Shared::PostList.new(posts: collections.posts.resources, category: "docs", show_tags: false) %>
