@@ -1,4 +1,4 @@
-src/TODO
+src/_TODO
 
 # Bridgetown
 output
@@ -45,3 +45,6 @@ yarn-debug.log*
 
 # Local Netlify folder
 .netlify
+
+# Installed gems (bundle config set path vendor/bundle)
+/vendor/
