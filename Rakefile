@@ -8,8 +8,14 @@ task default: :deploy
 #
 # Standard set of tasks, which you can customize if you wish:
 #
+task :production_env do
+  # Without this the deploy build runs in development and ships the live-reload script
+  ENV["BRIDGETOWN_ENV"] = "production"
+  ENV["NODE_ENV"] = "production"
+end
+
 desc "Build the Bridgetown site for deployment"
-task :deploy => [:clean, "frontend:build"] do
+task :deploy => [:production_env, :clean, "frontend:build"] do
   Bridgetown::Commands::Build.start
   # Mirror output/ to the server: --delete removes pages that no longer exist.
   # The trailing slashes matter: the *contents* of output/ land in the target folder,
