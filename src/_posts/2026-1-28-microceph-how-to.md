@@ -22,9 +22,9 @@ _This is the first draft of a how-to written in the context of the Canonical Ope
 <h4>Install Certbot</h4>
 <p>Certbot is a command line utility which makes acquiring and renewing SSL certificates from LetsEncrypt an easy, free and automated process. You can install Certbot with the snap or apt package manager.</p>
 <p>To install Certbot with snap:</p>
-<p><span class="docutils literal">sudo snap install certbot <span class="pre">--classic</span></span></p>
+<pre class="code literal-block"><code>sudo snap install certbot --classic</code></pre>
 <p>Or apt:</p>
-<p><span class="docutils literal">sudo <span class="pre">apt-get</span> install certbot <span class="pre">python3-certbot-apache</span> <span class="pre">-y</span></span></p>
+<pre class="code literal-block"><code>sudo apt-get install certbot python3-certbot-apache -y</code></pre>
 </section>
 <section id="get-a-certificate">
 <h4>Get a certificate</h4>

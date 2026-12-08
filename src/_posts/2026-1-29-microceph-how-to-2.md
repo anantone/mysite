@@ -24,9 +24,9 @@ _This is the second draft of a how-to written in the context of the Canonical Op
 <section id="install-certbot">
 <h4>Install Certbot</h4>
 <p>To install Certbot with snap:</p>
-<p><span class="docutils literal">sudo snap install certbot <span class="pre">--classic</span></span></p>
+<pre class="code literal-block"><code>sudo snap install certbot --classic</code></pre>
 <p>Or apt:</p>
-<p><span class="docutils literal">sudo <span class="pre">apt-get</span> install certbot <span class="pre">python3-certbot-apache</span> <span class="pre">-y</span></span></p>
+<pre class="code literal-block"><code>sudo apt-get install certbot python3-certbot-apache -y</code></pre>
 </section>
 <section id="get-a-certificate">
 <h4>Get a certificate</h4>
